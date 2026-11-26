@@ -647,7 +647,8 @@ focus_tree = {
         }
 		
         completion_reward = { 
-            
+            add_war_support = 0.05
+            add_ideas = AUS_austrian_nationalism
         }  
 
 		cost = 5
@@ -734,7 +735,10 @@ focus_tree = {
         }
 		
         completion_reward = { 
-            
+            swap_ideas = {
+                remove_idea = AUS_austrian_nationalism
+                add_idea = AUS_austrian_nationalism2
+            }
         }  
 
 		cost = 5
@@ -858,7 +862,18 @@ focus_tree = {
         }
 		
         completion_reward = { 
-            
+            add_popularity = {
+                ideology = authoritarianism
+                popularity = 0.05
+            }
+            add_popularity = {
+                ideology = social_democracy
+                popularity = -0.1
+            }
+            add_popularity = {
+                ideology = social_liberalism
+                popularity = -0.1
+            }
         }  
 
 		cost = 5
