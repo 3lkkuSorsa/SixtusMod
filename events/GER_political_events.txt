@@ -40,7 +40,7 @@ country_event = {
 	is_triggered_only = yes
 
 	option = {
-		name = "The kaiser won't be too happy about this..."
+		name = "Papen resigns his positions"
 		custom_effect_tooltip = GER_zentrums_ambitions_tt
 		activate_mission = GER_zentrum_ambitions
 		add_stability = 0.05
