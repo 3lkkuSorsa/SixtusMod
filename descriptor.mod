@@ -5,7 +5,7 @@ tags={
 	"Historical"
 }
 name="tuff mod"
-supported_version="1.19.*"
+supported_version="1.20.*"
 replace_path="history/states"
 replace_path="map"
 replace_path="map/strategicregions"
