@@ -273,6 +273,7 @@ country_event = {
 
 	option = {
 		name = "May this bring us stability and prosperity!"
+		set_cosmetic_tag = RHI_union
 	}
 }
 
