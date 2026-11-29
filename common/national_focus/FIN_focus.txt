@@ -191,7 +191,7 @@ focus_tree = {
         id = FIN_mechanized_divisions
         icon = GFX_goal_generic_mechanized_wave
         x = 59
-        y = 14
+        y = 12
 
         prerequisite = {
             focus = FIN_mechanized_efforts
